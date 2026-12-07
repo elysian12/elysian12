@@ -1,5 +1,7 @@
 <a href="https://www.iamaman.in"><img src="header.jpg" alt="Aman Singh, software engineer: mobile, full-stack and DevOps" width="100%"></a>
 
+<p align="center"><a href="https://www.iamaman.in"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=FF6B4A&center=true&vCenter=true&width=620&lines=Flutter+apps+for+iOS+and+Android;NestJS+%2B+Next.js+backends+and+admin;AWS+infra+and+CI%2FCD;15+products+shipped%2C+app+to+cloud" alt="Flutter apps, NestJS and Next.js backends, AWS and CI/CD"></a></p>
+
 ### Hi, I'm Aman Singh 👋
 
 I'm a software engineer in Hyderabad who ships products end to end: **Flutter** apps for iOS and Android, **NestJS / Node.js** backends, **Next.js** admin and web, and the **AWS** infrastructure and CI/CD under them.
@@ -22,7 +24,15 @@ Right now I'm at **Dwellspring**, where I own the app (audio, offline, paywalls,
 - **[flutter-agent](https://github.com/elysian12/flutter-agent)**: lets AI agents drive Flutter apps through ADB, the Dart VM Service and the Flutter daemon.
 
 #### Stack
-`Flutter` `Dart` `Kotlin` `Swift` `TypeScript` `NestJS` `Node.js` `Next.js` `PostgreSQL` `MongoDB` `Redis` `AWS` `Docker` `GitHub Actions`
+<p><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,ts,nestjs,nodejs,nextjs,postgres,mongodb,redis,aws,docker,githubactions,firebase&theme=dark&perline=15" alt="Flutter, Dart, Kotlin, Swift, TypeScript, NestJS, Node.js, Next.js, PostgreSQL, MongoDB, Redis, AWS, Docker, GitHub Actions, Firebase"></p>
+
+#### Activity
+<p><img src="https://streak-stats.demolab.com?user=elysian12&theme=dark&background=111110&ring=FF6B4A&fire=FF6B4A&currStreakLabel=FF6B4A&sideLabels=edeae3&dates=a7a298&stroke=2e2d29&hide_border=true" alt="Contribution streak" width="100%"></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elysian12/elysian12/output/snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/elysian12/elysian12/output/snake-light.svg" width="100%">
+</picture>
 
 #### Writing
 <!-- BLOG-POST-LIST:START -->
