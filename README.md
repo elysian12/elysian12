@@ -1,6 +1,6 @@
 <a href="https://www.iamaman.in"><img src="header.jpg" alt="Aman Singh, software engineer: mobile, full-stack and DevOps" width="100%"></a>
 
-<p align="center"><a href="https://www.iamaman.in"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=FF6B4A&center=true&vCenter=true&width=620&lines=Flutter+apps+for+iOS+and+Android;NestJS+%2B+Next.js+backends+and+admin;AWS+infra+and+CI%2FCD;15+products+shipped%2C+app+to+cloud" alt="Flutter apps, NestJS and Next.js backends, AWS and CI/CD"></a></p>
+<p align="center"><a href="https://www.iamaman.in"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=FF6B4A&center=true&vCenter=true&width=620&lines=Flutter+apps+for+iOS+and+Android;NestJS+%2B+Next.js+backends+and+admin;AWS+infra+and+CI%2FCD;16+products+shipped%2C+app+to+cloud" alt="Flutter apps, NestJS and Next.js backends, AWS and CI/CD"></a></p>
 
 ### Hi, I'm Aman Singh 👋
 
@@ -8,7 +8,7 @@ I'm a software engineer in Hyderabad who ships products end to end: **Flutter** 
 
 Right now I'm at **Dwellspring**, where I own the app (audio, offline, paywalls, CI/CD and the Alexa skill) for 50K+ users. Before that I built Futureogy, Flashoot, Protean SurakshAA, Nuuk and more.
 
-**15 products · 36 builds.** Case studies for each are on **[iamaman.in](https://www.iamaman.in)**.
+**16 products · 37 builds.** Case studies for each are on **[iamaman.in](https://www.iamaman.in)**.
 
 #### 📚 New: [Flutter Decoded](https://www.flutterdecoded.online/)
 A free, no-sign-up Flutter course I built for the community: **46 interactive lessons**, **25 live simulators**, interview prep with a mock-interview mode, in 9 languages. **[Start learning →](https://www.flutterdecoded.online/)**
