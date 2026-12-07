@@ -10,6 +10,9 @@ Right now I'm at **Dwellspring**, where I own the app (audio, offline, paywalls,
 
 **15 products · 36 builds.** Case studies for each are on **[iamaman.in](https://www.iamaman.in)**.
 
+#### 📚 New: [Flutter Decoded](https://www.flutterdecoded.online/)
+A free, no-sign-up Flutter course I built for the community: **46 interactive lessons**, **25 live simulators**, interview prep with a mock-interview mode, in 9 languages. **[Start learning →](https://www.flutterdecoded.online/)**
+
 #### Selected work
 | Product | What I built | Stack |
 |---|---|---|
@@ -27,7 +30,7 @@ Right now I'm at **Dwellspring**, where I own the app (audio, offline, paywalls,
 <p><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,ts,nestjs,nodejs,nextjs,postgres,mongodb,redis,aws,docker,githubactions,firebase&theme=dark&perline=15" alt="Flutter, Dart, Kotlin, Swift, TypeScript, NestJS, Node.js, Next.js, PostgreSQL, MongoDB, Redis, AWS, Docker, GitHub Actions, Firebase"></p>
 
 #### Activity
-<p><img src="https://streak-stats.demolab.com?user=elysian12&theme=dark&background=111110&ring=FF6B4A&fire=FF6B4A&currStreakLabel=FF6B4A&sideLabels=edeae3&dates=a7a298&stroke=2e2d29&hide_border=true" alt="Contribution streak" width="100%"></p>
+<p><img src="https://streak-stats.demolab.com?user=elysian12&theme=dark&background=111110&ring=FF6B4A&fire=FF6B4A&currStreakLabel=FF6B4A&sideLabels=edeae3&dates=a7a298&stroke=2e2d29&hide_border=true" alt="Contribution streak" width="480"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elysian12/elysian12/output/snake-dark.svg">
